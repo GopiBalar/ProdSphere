@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Dancing Script';
+  src: url('/fonts/DancingScript/DancingScript-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Libertinus Math';
+  src: url('/fonts/Libertinus_Math/LibertinusMath-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Labrada';
+  src: url('/fonts/Labrada/Labrada-Regular.ttf') format('truetype');
+  font-weight: 700;
+  font-style: 400;
+  font-display: swap;
+}
+
+:root {
+  --color-primary-dark: #3f6b57;
+  --color-primary-light: #3f6b57;
+  /* --color-primary-light: #336633; */
+  --color-secondary: #a79b7b;
+  --color-background-default: #f9f9f9;
+  --color-text-main: #000000;
+  --color-text-muted: #90827e;
+  --color-bg-inverse: #f4ffff;
+  --color-error: #ff0000;
+  --color-light: #ffffff;
+  --font-dancing: 'Dancing Script';
+  --font-labrada: 'Labrada';
+  --font-libertinus: 'Libertinus Math';
+}
+
+@theme {
+  --color-primary-dark: var(--color-primary-dark);
+  --color-primary-light: var(--color-primary-light);
+  --color-secondary: var(--color-secondary);
+  --color-background: var(--color-background-default);
+  --color-text-primary: var(--color-text-main);
+  --color-text-secondary: var(--color-text-muted);
+  --color-background-info: var(--color-bg-inverse);
+  --color-error: var(--color-error);
+  --color-light: var(--color-light);
+  --font-dancing: var(--font-dancing);
+  --font-libertinus: var(--font-libertinus);
+  --font-labrada: var(--font-labrada);
+}
+
+@keyframes animatedButton {
+  0% {
+    box-shadow: 0 0 0 0 #336633;
+  }
+
+  70% {
+    box-shadow: 0 0 0 12px rgba(163, 115, 255, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(163, 115, 255, 0);
+  }
+}
+
+.animatedButton {
+  animation: animatedButton 2.5s ease-out infinite;
+  border-radius: 8px;
+}
+
+* {
+  font-family: 'Libertinus Math' !important;
+}
